@@ -3,7 +3,7 @@ window.SCHEDULE_DATA = {
   "department": "信息工程学院",
   "className": "普高2026级数字媒体技术1班",
   "semester": "2026—2027 学年 · 第一学期",
-  "sourceUpdated": "2026-11-23",
+  "sourceUpdated": "2026-12-10",
   "courses": [
     {
       "name": "美术基础",
@@ -40,14 +40,15 @@ window.SCHEDULE_DATA = {
     },
     {
       "name": "智能编程基础与实践",
-      "day": 3,
-      "weekStart": 19,
-      "weekEnd": 19,
-      "start": 1,
-      "end": 2,
+      "day": 4,
+      "weekStart": 15,
+      "weekEnd": 15,
+      "start": 5,
+      "end": 6,
       "location": "从化校区 计算机楼 201",
       "teacher": "吴杰楠",
-      "id": "course-4"
+      "id": "course-4",
+      "scheduleNote": "原第 19 周周三第 1–2 节智能编程基础与实践提前到本次上课。"
     },
     {
       "name": "生成式AI数字图像处理",
@@ -270,6 +271,30 @@ window.SCHEDULE_DATA = {
       "teacher": "吴杰楠",
       "id": "course-23",
       "scheduleNote": "按 11 月 23–29 日教务周课表新增本次安排：11 月 26 日周四第 5–8 节，计算机楼 201；本周三原有第 1–4 节照常。其他周次暂按原课表。"
+    },
+    {
+      "name": "美术基础",
+      "day": 1,
+      "weekStart": 15,
+      "weekEnd": 15,
+      "start": 9,
+      "end": 11,
+      "location": "从化校区 综合教学楼 708",
+      "teacher": "郭青",
+      "id": "course-24",
+      "scheduleNote": "补第 11 周周二第 1–3 节美术基础。"
+    },
+    {
+      "name": "党史",
+      "day": 4,
+      "weekStart": 16,
+      "weekEnd": 16,
+      "start": 11,
+      "end": 12,
+      "location": "从化校区 实训一号楼 101",
+      "teacher": "周娇",
+      "id": "course-25",
+      "scheduleNote": "补第 11 周周五第 1–2 节党史。"
     }
   ],
   "semesterStart": "2026-09-07",
@@ -399,6 +424,21 @@ window.SCHEDULE_DATA = {
       "start": "2026-11-23",
       "end": "2026-11-29",
       "text": "第 12 周教务课表更新：周四智能编程基础与实践第 5–8 节（14:10–17:05），计算机楼 201；周四国家安全教育第 11–12 节改在综合教学楼 404。"
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "text": "周一第 9–11 节补美术基础，在综合教学楼 708。周四第 5–6 节上智能编程基础与实践，在计算机楼 201，由第 19 周提前。"
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "text": "周四第 11–12 节补党史，在实训一号楼 101。"
+    },
+    {
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "text": "周三第 1–2 节智能编程基础与实践已调至第 15 周周四。"
     }
   ]
 };
