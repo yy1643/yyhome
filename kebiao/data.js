@@ -3,7 +3,7 @@ window.SCHEDULE_DATA = {
   "department": "信息工程学院",
   "className": "普高2026级数字媒体技术1班",
   "semester": "2026—2027 学年 · 第一学期",
-  "sourceUpdated": "2026-12-17",
+  "sourceUpdated": "2026-12-18",
   "courses": [
     {
       "name": "美术基础",
@@ -175,7 +175,11 @@ window.SCHEDULE_DATA = {
       "location": "从化校区 实训一号楼 101",
       "teacher": "周娇",
       "id": "course-15",
-      "scheduleNote": "调课：原第 10 周周五第 1–2 节，调整到第 18 周周四第 5–6 节；地点仍为实训一号楼 101。"
+      "scheduleNote": "2027 年 1 月 7 日（第 18 周周四）第 5–6 节为期末考试。考试时间按群通知为 14:00–15:35。",
+      "exam": true,
+      "timeStart": "14:00",
+      "timeEnd": "15:35",
+      "teacherRole": "授课教师"
     },
     {
       "name": "生成式AI数字图像处理",
@@ -413,7 +417,7 @@ window.SCHEDULE_DATA = {
     {
       "start": "2027-01-04",
       "end": "2027-01-10",
-      "text": "调课：本周四第 5–6 节补上原第 10 周周五的党史课，地点为实训一号楼 101。"
+      "text": "党史期末考试：1 月 7 日（周四）第 5–6 节，按群通知 14:00–15:35，考场为从化校区实训一号楼 101。"
     },
     {
       "start": "2027-01-11",
