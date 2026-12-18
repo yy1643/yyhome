@@ -3,7 +3,7 @@ window.SCHEDULE_DATA = {
   "department": "信息工程学院",
   "className": "普高2026级数字媒体技术1班",
   "semester": "2026—2027 学年 · 第一学期",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-17",
   "courses": [
     {
       "name": "美术基础",
@@ -295,6 +295,21 @@ window.SCHEDULE_DATA = {
       "teacher": "周娇",
       "id": "course-25",
       "scheduleNote": "补第 11 周周五第 1–2 节党史。"
+    },
+    {
+      "id": "exam-1",
+      "name": "智能编程基础与实践",
+      "day": 4,
+      "weekStart": 19,
+      "weekEnd": 19,
+      "start": 1,
+      "end": 4,
+      "exam": true,
+      "timeStart": "09:30",
+      "timeEnd": "11:30",
+      "location": "从化校区 计算机楼 201",
+      "teacher": "吴杰楠、潘美莲",
+      "scheduleNote": "2027 年 1 月 14 日（周四）期末考试。"
     }
   ],
   "semesterStart": "2026-09-07",
@@ -439,6 +454,11 @@ window.SCHEDULE_DATA = {
       "start": "2027-01-11",
       "end": "2027-01-17",
       "text": "周三第 1–2 节智能编程基础与实践已调至第 15 周周四。"
+    },
+    {
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "text": "期末考试：1 月 14 日（周四）09:30–11:30，智能编程基础与实践，考场为计算机楼 201。"
     }
   ]
 };
