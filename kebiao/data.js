@@ -3,7 +3,7 @@ window.SCHEDULE_DATA = {
   "department": "信息工程学院",
   "className": "普高2026级数字媒体技术1班",
   "semester": "2026—2027 学年 · 第一学期",
-  "sourceUpdated": "2026-12-18",
+  "sourceUpdated": "2026-12-22",
   "courses": [
     {
       "name": "美术基础",
@@ -87,7 +87,7 @@ window.SCHEDULE_DATA = {
       "name": "生成式AI数字图像处理",
       "day": 4,
       "weekStart": 6,
-      "weekEnd": 18,
+      "weekEnd": 16,
       "start": 9,
       "end": 10,
       "location": "从化校区 计算机楼 201",
@@ -314,6 +314,29 @@ window.SCHEDULE_DATA = {
       "location": "从化校区 计算机楼 201",
       "teacher": "吴杰楠、潘美莲",
       "scheduleNote": "2027 年 1 月 14 日（周四）期末考试。"
+    },
+    {
+      "name": "生成式AI数字图像处理",
+      "day": 4,
+      "weekStart": 18,
+      "weekEnd": 18,
+      "start": 9,
+      "end": 10,
+      "location": "从化校区 计算机楼 201",
+      "teacher": "潘美莲",
+      "id": "course-26"
+    },
+    {
+      "name": "生成式AI数字图像处理",
+      "day": 3,
+      "weekStart": 17,
+      "weekEnd": 17,
+      "start": 7,
+      "end": 8,
+      "location": "从化校区 计算机楼 201",
+      "teacher": "潘美莲",
+      "id": "course-27",
+      "scheduleNote": "原 2026 年 12 月 31 日周四第 9–10 节，调至 12 月 30 日周三第 7–8 节，地点为计算机楼 201。"
     }
   ],
   "semesterStart": "2026-09-07",
@@ -463,6 +486,11 @@ window.SCHEDULE_DATA = {
       "start": "2027-01-14",
       "end": "2027-01-14",
       "text": "期末考试：1 月 14 日（周四）09:30–11:30，智能编程基础与实践，考场为计算机楼 201。"
+    },
+    {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "text": "第 17 周调课：生成式AI数字图像处理从 12 月 31 日周四第 9–10 节移至 12 月 30 日周三第 7–8 节（15:40–17:05），地点为计算机楼 201。"
     }
   ]
 };
